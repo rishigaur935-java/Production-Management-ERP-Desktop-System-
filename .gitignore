@@ -1,0 +1,47 @@
+# Visual Studio user/cache files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# NuGet packages are restored automatically
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+
+# Logs and generated reports
+*.log
+DiagnosticsLog/
+FinalBomFiles/
+FinalDailyProductionFiles/
+FinalFiles/
+FinalMonthlyProductionFiles/
+FinalMonthlyProductionReports/
+MailTemp/
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
+App.config.local
+*.secret.config
+secrets.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/.ropeproject
+.vscode/.history
